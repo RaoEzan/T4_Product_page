@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.hero {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+  color: #333;
+  padding: 90px 50px;
+  margin: -1px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-top: 0px;
+}
+
+.hero .sub-head {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #222;
+  color: #f39c12;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #000;
+    color: #fff;
+    box-shadow: #555 0px 0px 10px;
+}
+
+/* Features */
+.features {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.features h2 {
+  margin-bottom: 40px;
+  font-size: 28px;
+  color: #222;
+}
+
+.feature-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  width: 300px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+.feature-card i {
+  font-size: 35px;
+  color: #f39c12;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 28px;
+  margin-top: 48px;
+  color: #222;
+  text-align: center;
+  
+}
+.testimonial {
+  padding: 60px 20px;
+  background: #fff;
+  font-style: italic;
+}
+
+.testimonial blockquote {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.testimonial .author {
+  font-weight: bold;
+  color: #333;
+}
+
+.final-cta {
+  background: #222;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.final-cta h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+ @media (min-width: 600px) {
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Desktop (3 columns) */
+    @media (min-width: 900px) {
+      .card-container {
+        grid-template-columns: repeat(3, 1fr);
+      }
+}
